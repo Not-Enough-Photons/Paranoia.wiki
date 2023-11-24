@@ -5,13 +5,13 @@
 
 #### This is the official source code for the BONELAB mod, Paranoia.
 
-#### Paranoia is an experimental horror mod for BONELAB' Baseline level and more. All code in this project is subject to change with time.
+#### Paranoia is an experimental horror mod for BONELAB's Baseline level and more. All code in this project is subject to change with time.
 
 ## Contents:
 
 |   Folder   	| Description                                                                      	|
 |:----------:	|----------------------------------------------------------------------------------	|
-| Entities   	| Contains all base hallucination classes and entities.                            	|
+| [Entities](https://github.com/Not-Enough-Photons/Paranoia/wiki/Entities)   	| Contains all entities and related scripts.                            	|
 | Events    	| Contains all events that can be executed when a tick finishes.                   	|
 | Managers   	| Contains the manager and the tick class for the mod when you load into a supported level. 	|
 | Helpers   	| Contains helper methods for easier developments.                                 	|
