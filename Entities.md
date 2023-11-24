@@ -34,11 +34,11 @@ Rapidly darts around the map.
 ### Vanisher
 Heads for the player until spotted, then does what he does best.
 ***
-Look Threshold (Float) : The threshold for looking at it. Higher = more precise.
-Movement Speed (Float) : How fast it moves.
-Vanish Object ([GameObject](https://docs.unity3d.com/2021.3/Documentation/Manual/class-GameObject.html)) : The object to disable.
-Vanish Particles ([ParticleSystem](https://docs.unity3d.com/2021.3/Documentation/Manual/class-ParticleSystem.html)) : The particle system to play.
-Vanish Sound ([AudioSource](https://docs.unity3d.com/2021.3/Documentation/Manual/class-AudioSource.html)) : The audio source to play.
+* Look Threshold (Float) : The threshold for looking at it. Higher = more precise.
+* Movement Speed (Float) : How fast it moves.
+* Vanish Object ([GameObject](https://docs.unity3d.com/2021.3/Documentation/Manual/class-GameObject.html)) : The object to disable.
+* Vanish Particles ([ParticleSystem](https://docs.unity3d.com/2021.3/Documentation/Manual/class-ParticleSystem.html)) : The particle system to play.
+* Vanish Sound ([AudioSource](https://docs.unity3d.com/2021.3/Documentation/Manual/class-AudioSource.html)) : The audio source to play.
 ### Crasher
 ![Crasher](https://github.com/Not-Enough-Photons/Paranoia/assets/30084485/bc38ab70-4734-43d8-b370-51240f782cd8)
 
