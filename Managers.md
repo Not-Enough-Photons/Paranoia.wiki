@@ -8,20 +8,19 @@ The driving force of the entities.
 
 ***
 
-* WILL FILL OUT FIELDS SOON
+* ManagerType: The type of manager. Keep this as Paranoia, the other 2 types are only ever used internally.
 
-## Baseline Manager
+### Event Settings
 
-Have to control the fog somehow, right?
+* Event Timer Min: The minimum time to select for event ticks
+* Event Timer Max: The maximum time to select for event ticks
+* Lights ([Light[]](https://docs.unity3d.com/2021.3/Documentation/Manual/Lights.html)): All realtime lights in the scene, for switching on/off lights.
+* NPC Move Locations ([Transform[]](https://docs.unity3d.com/2021.3/Documentation/Manual/class-Transform.html)): Places where NPCs can walk to for walk events.
+* Grab Sounds ([AudioClip[]](https://docs.unity3d.com/2021.3/Documentation/Manual/class-AudioClip.html)): Sounds to play when an NPC is grabbed from a grab event.
 
-***
+### Entity Settings
 
-* WILL FILL OUT FIELDS SOON
+### Door Settings
 
-## Museum Manager
+### Extra Settings
 
-Controls the sign and prohibits the door's arrival until the time is right.
-
-***
-
-* WILL FILL OUT FIELDS SOON
